@@ -7,5 +7,5 @@
 </div>
 
 <div align="center">
-  <img src="./finished.gif" width="600" alt="test">
+  <img src="./finishednew.gif" width="600" alt="test">
 </div>
