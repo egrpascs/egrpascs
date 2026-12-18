@@ -5,3 +5,7 @@
 <div align="center">
   <img src="./finishednew.gif" alt="test">
 </div>
+
+<div align="center">
+  <img src="./finishedsecond.gif" alt="test">
+</div>
